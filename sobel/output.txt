@@ -1,0 +1,388 @@
+========================================================================
+Ejecutando: sobel_secuential.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_secuential.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: secuential
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 33.494058
+Salida: woman-kid_sobel_secuential.png
+
+========================================================================
+Ejecutando: sobel_threading.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_threading.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: threading
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 34.247642
+Salida: woman-kid_sobel_threading.png
+
+========================================================================
+Ejecutando: sobel_multiprocessing.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_multiprocessing.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: multiprocessing.Pool
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 34.850197
+Salida: woman-kid_sobel_multiprocessing.png
+
+========================================================================
+Ejecutando: sobel_numpy.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numpy.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: numpy
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.254844
+Salida: woman-kid_sobel_numpy.png
+
+========================================================================
+Ejecutando: sobel_numba_serial.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba_serial.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: numba.njit(parallel=False)
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.109673
+Salida: woman-kid_sobel_numba_serial.png
+
+========================================================================
+Ejecutando: sobel_numba.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: numba.njit(parallel=True)
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.285010
+Salida: woman-kid_sobel_numba.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cpu.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cpu.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: pytorch(cpu)
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.108927
+Salida: woman-kid_sobel_pytorch_cpu.png
+
+========================================================================
+Ejecutando: sobel_pytorch_mps.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_mps.py --image woman-kid.jpg --workers 1
+========================================================================
+Modo: pytorch(mps)
+Workers: 1
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.507260
+Salida: woman-kid_sobel_pytorch_mps.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cuda.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cuda.py --image woman-kid.jpg --workers 1
+========================================================================
+CUDA no esta disponible en este entorno/dispositivo
+Fallo: sobel_pytorch_cuda.py (exit code 1)
+
+========================================================================
+Ejecutando: sobel_secuential.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_secuential.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: secuential
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 33.781524
+Salida: woman-kid_sobel_secuential.png
+
+========================================================================
+Ejecutando: sobel_threading.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_threading.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: threading
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 33.741011
+Salida: woman-kid_sobel_threading.png
+
+========================================================================
+Ejecutando: sobel_multiprocessing.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_multiprocessing.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: multiprocessing.Pool
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 10.648173
+Salida: woman-kid_sobel_multiprocessing.png
+
+========================================================================
+Ejecutando: sobel_numpy.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numpy.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: numpy
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.199406
+Salida: woman-kid_sobel_numpy.png
+
+========================================================================
+Ejecutando: sobel_numba_serial.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba_serial.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: numba.njit(parallel=False)
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.110054
+Salida: woman-kid_sobel_numba_serial.png
+
+========================================================================
+Ejecutando: sobel_numba.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: numba.njit(parallel=True)
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.267121
+Salida: woman-kid_sobel_numba.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cpu.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cpu.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: pytorch(cpu)
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.109094
+Salida: woman-kid_sobel_pytorch_cpu.png
+
+========================================================================
+Ejecutando: sobel_pytorch_mps.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_mps.py --image woman-kid.jpg --workers 4
+========================================================================
+Modo: pytorch(mps)
+Workers: 4
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.263285
+Salida: woman-kid_sobel_pytorch_mps.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cuda.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cuda.py --image woman-kid.jpg --workers 4
+========================================================================
+CUDA no esta disponible en este entorno/dispositivo
+Fallo: sobel_pytorch_cuda.py (exit code 1)
+
+========================================================================
+Ejecutando: sobel_secuential.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_secuential.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: secuential
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 33.989753
+Salida: woman-kid_sobel_secuential.png
+
+========================================================================
+Ejecutando: sobel_threading.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_threading.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: threading
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 34.263918
+Salida: woman-kid_sobel_threading.png
+
+========================================================================
+Ejecutando: sobel_multiprocessing.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_multiprocessing.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: multiprocessing.Pool
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 7.489391
+Salida: woman-kid_sobel_multiprocessing.png
+
+========================================================================
+Ejecutando: sobel_numpy.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numpy.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: numpy
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.186119
+Salida: woman-kid_sobel_numpy.png
+
+========================================================================
+Ejecutando: sobel_numba_serial.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba_serial.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: numba.njit(parallel=False)
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.109903
+Salida: woman-kid_sobel_numba_serial.png
+
+========================================================================
+Ejecutando: sobel_numba.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: numba.njit(parallel=True)
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.269794
+Salida: woman-kid_sobel_numba.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cpu.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cpu.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: pytorch(cpu)
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.097227
+Salida: woman-kid_sobel_pytorch_cpu.png
+
+========================================================================
+Ejecutando: sobel_pytorch_mps.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_mps.py --image woman-kid.jpg --workers 10
+========================================================================
+Modo: pytorch(mps)
+Workers: 10
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.214864
+Salida: woman-kid_sobel_pytorch_mps.png
+
+========================================================================
+Ejecutando: sobel_pytorch_cuda.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_pytorch_cuda.py --image woman-kid.jpg --workers 10
+========================================================================
+CUDA no esta disponible en este entorno/dispositivo
+Fallo: sobel_pytorch_cuda.py (exit code 1)
+
+========================================================================
+Ejecutando: sobel_secuential.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_secuential.py --image woman-kid.jpg --workers 16
+========================================================================
+Modo: secuential
+Workers: 16
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 33.743230
+Salida: woman-kid_sobel_secuential.png
+
+========================================================================
+Ejecutando: sobel_threading.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_threading.py --image woman-kid.jpg --workers 16
+========================================================================
+Modo: threading
+Workers: 16
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 34.318019
+Salida: woman-kid_sobel_threading.png
+
+========================================================================
+Ejecutando: sobel_multiprocessing.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_multiprocessing.py --image woman-kid.jpg --workers 16
+========================================================================
+Modo: multiprocessing.Pool
+Workers: 16
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 8.294807
+Salida: woman-kid_sobel_multiprocessing.png
+
+========================================================================
+Ejecutando: sobel_numpy.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numpy.py --image woman-kid.jpg --workers 16
+========================================================================
+Modo: numpy
+Workers: 16
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.189272
+Salida: woman-kid_sobel_numpy.png
+
+========================================================================
+Ejecutando: sobel_numba_serial.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba_serial.py --image woman-kid.jpg --workers 16
+========================================================================
+Modo: numba.njit(parallel=False)
+Workers: 16
+Imagen: woman-kid.jpg
+Resolucion: 5575x3717
+Checksum: 269957106
+Tiempo (segundos): 0.109538
+Salida: woman-kid_sobel_numba_serial.png
+
+========================================================================
+Ejecutando: sobel_numba.py
+Comando: /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/bin/python /Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py --image woman-kid.jpg --workers 16
+========================================================================
+Traceback (most recent call last):
+  File "/Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py", line 88, in <module>
+    main()
+    ~~~~^^
+  File "/Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/sobel/sobel_numba.py", line 66, in main
+    set_num_threads(args.workers)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/lib/python3.14/site-packages/numba/np/ufunc/parallel.py", line 612, in set_num_threads
+    snt_check(n)
+    ~~~~~~~~~^^^
+  File "/Users/fgonzale/Documents/untdf/sistemas-paralelos-code-2026/.venv/lib/python3.14/site-packages/numba/np/ufunc/parallel.py", line 574, in snt_check
+    raise ValueError(msg)
+ValueError: The number of threads must be between 1 and 10
+Fallo: sobel_numba.py (exit code 1)
+
